@@ -182,7 +182,7 @@ I'm actively seeking opportunities to learn, contribute, and connect within the 
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/santhiya-joe-harson-j-41602a291)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/santhiyajoeharsonj/)
 
 </div>
 
