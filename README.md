@@ -1,7 +1,7 @@
 <div align="center">
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=32&pause=1000&color=6E40C9&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Santhiya+Joe+Harson;AI+%26+ML+Enthusiast;Building+Intelligent+Systems;Generative+AI+Explorer" alt="Typing SVG" />
-
+ 
 <br/>
 
 <a href="https://www.linkedin.com/in/santhiyajoeharsonj/">
