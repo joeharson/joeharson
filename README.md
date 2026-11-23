@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=32&pause=1000&color=6E40C9&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Santhiya+Joe+Harson;Machine+Learning+Engineer;Building+Intelligent+Systems;Generative+%26+Agentic+AI+Explorer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&pause=1000&color=6E40C9&center=true&vCenter=true&width=900&height=60&lines=Hi+%F0%9F%91%8B+I'm+Santhiya+Joe+Harson;Machine+Learning+Engineer;Building+Intelligent+Systems;Generative+%26+Agentic+AI+Explorer" alt="Typing SVG" />
 
 <br/>
 
@@ -20,8 +20,8 @@
 > *"Passionate about building intelligent systems that solve real-world problems."*
 
 **Santhiya Joe Harson J** - AI & Data Science engineer specializing in end-to-end intelligent systems.<br/>
-From **Computer Vision pipelines** to **Agentic GraphRAG applications**, I combine research depth with real-world engineering impact.<br/>
-Currently working as an **AI Engineer** at **iQube Technical Forum**, KCT. A multiple-time hackathon winner and finalist. 🏆
+From **Machine Learning** and **Deep Learning** to **Generative AI** and **Agentic AI**, I design, build and deploy AI solutions across the full development lifecycle, turning research ideas into production-ready systems.<br/>
+I'm fascinated by how machines learn, reason and act, and I love exploring everything from vision models and language models to autonomous AI agents. I'm always curious to learn the next big thing in AI and build with it. 🚀
 
 <br/>
 
