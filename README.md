@@ -21,11 +21,11 @@
 
 **Santhiya Joe Harson J** - AI & Data Science engineer specializing in end-to-end intelligent systems.<br/>
 From **Computer Vision pipelines** to **Agentic GraphRAG applications**, I combine research depth with real-world engineering impact.<br/>
-Currently serving as **Associate** in the KCT AI & DS Dept. Association and an **AI Engineer** at **iQube Technical Forum**. A multiple-time hackathon winner and finalist. 🏆
+Currently working as an **AI Engineer** at **iQube Technical Forum**, KCT. A multiple-time hackathon winner and finalist. 🏆
 
 <br/>
 
-🎓 &nbsp;**B.Tech AI & DS** · KCT · 2027 · CGPA 8.53 &nbsp;&nbsp;|&nbsp;&nbsp; 📍&nbsp;**Coimbatore, India** 🇮🇳 &nbsp;&nbsp;|&nbsp;&nbsp; 🔭 &nbsp;**ML · DL · CV · NLP · GenAI · Agentic AI · MCP** &nbsp;&nbsp;|&nbsp;&nbsp; 💼 &nbsp;**Open to Job and Internships**
+🎓 &nbsp;**B.Tech AI & DS** · KCT · 2027 &nbsp;&nbsp;|&nbsp;&nbsp; 📍&nbsp;**Coimbatore, India** 🇮🇳 &nbsp;&nbsp;|&nbsp;&nbsp; 🔭 &nbsp;**ML · DL · CV · NLP · GenAI · Agentic AI · MCP** &nbsp;&nbsp;|&nbsp;&nbsp; 💼 &nbsp;**Open to Job and Internships**
 
 ---
 
@@ -111,33 +111,11 @@ Currently serving as **Associate** in the KCT AI & DS Dept. Association and an *
 
 ---
 
-## 🧪 Featured Projects
-
-| Project | What it does | Tech |
-|---|---|---|
-| 🧳 **Pathora – AI Travel Itinerary Agent** | ReAct agentic travel planner that creates personalized, ready-to-follow itineraries by orchestrating LLM reasoning with real-time flight and web information. | `Python` `LangGraph` `LangChain` `MCP` `ReAct` `LangSmith` `AviationStack` `ScrapeGraphAI` `PostgreSQL` `Render` |
-| ⚖️ **LexiAI – AI Tax & GST Legal Assistant** | Tackles fragmented Indian GST/Tax law navigation and LLM hallucinations with citation-grounded legal guidance and notice analysis via an Agentic GraphRAG pipeline (BM25 + vector + knowledge graph hybrid retrieval, with reranking). | `Python` `GraphRAG` `Knowledge Graph` `BM25` `Qdrant` `Neo4j` `OCR` `Multi-Agent` `LLMs` |
-| 📐 **Automatic Dimensional Inspection System** | Industrial computer vision system for automated dimensional inspection and manufacturing tolerance verification using real-time image processing. | `Python` `YOLO` `OpenCV` `Camera Calibration` `Jetson` `FastAPI` `MediaPipe` |
-| 🥽 **AI-Powered AR Diagnostic & Assistant System** | AR healthcare assistant combining AI glaucoma detection with a RAG-powered virtual assistant for diagnosis support and medical training. | `Python` `Meta Quest 2` `Unity` `Computer Vision` `RAG` `LLMs` `Gemini` |
-
-> 🔗 Check out my pinned repositories for code and demos.
-
----
-
 ## 💼 Experience & Roles
 
 <table>
   <tr>
-    <td width="36" align="center">🏛️</td>
-    <td><b>Dept. Association – AI & DS, KCT</b></td>
-    <td>
-      <code>Associate</code> · Aug 2025 – Present<br/>
-      <code>Event Coordinator</code> · Aug 2024 – Aug 2025<br/>
-      <sub>Leading AI & DS community events, workshops & inter-departmental initiatives</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">💡</td>
+    <td width="36" align="center">💡</td>
     <td><b>iQube Technical Forum, KCT</b></td>
     <td>
       <code>AI Engineer</code> · Apr 2024 – Present<br/>
@@ -180,30 +158,6 @@ Currently serving as **Associate** in the KCT AI & DS Dept. Association and an *
 - 🏅 **Awardee** – Forge Hackathon
 - 🎯 **Finalist** – Sankara Innovation Challenge
 - 💻 **Participant** – Intel GenAI Hackathon
-- 🤝 **Department Association Member** – 3 years
-
----
-
-## 🎓 Education
-
-| Qualification | Institution | Year | Score |
-|:---|:---|:---:|:---:|
-| **B.Tech, AI & Data Science Engineering** | Kumaraguru College of Technology, Coimbatore | 2023 – 2027 | CGPA 8.53 |
-| **Higher Secondary (Class XII)** | Sri Ragavendra Matric Higher Secondary School | 2022 – 2023 | 90.3% |
-
----
-
-## 📜 Certifications
-
-| | Domain | Certification |
-|:---:|:---|:---|
-| ☁️ | **Machine Learning** | AWS Academy Graduate: Machine Learning Foundations |
-| 📊 | **Data Visualization** | University of Illinois: Data Visualization |
-| ⚡ | **Edge AI** | NPTEL Elite + Gold: Edge Computing |
-| 🕵️ | **Agentic AI** | AICTE: Agentic Process Automation (APAaaS) Virtual Internship |
-| ☁️ | **Cloud** | AICTE: AI-Powered Cloud Engineer Virtual Internship |
-| 📈 | **Business Intelligence** | Coursera: Microsoft Data Analysis and Visualization with Power BI |
-| ⚖️ | **AI & Law** | Coursera: AI in Law: Research, Risk, and Legal Drafting |
 
 ---
 
