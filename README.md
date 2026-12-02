@@ -3,7 +3,7 @@
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&pause=1000&color=6E40C9&center=true&vCenter=true&width=900&height=60&lines=Hi+%F0%9F%91%8B+I'm+Santhiya+Joe+Harson;Machine+Learning+Engineer;Building+Intelligent+Systems;Generative+%26+Agentic+AI+Explorer" alt="Typing SVG" />
 
 <br/>
- 
+
 <a href="https://www.linkedin.com/in/santhiyajoeharsonj/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
